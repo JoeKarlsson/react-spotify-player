@@ -1,0 +1,23 @@
+{
+	"title": "React Spotify Player",
+	"description": "A real-time Spotify now-playing player built with React.",
+	"upload_type": "software",
+	"creators": [
+		{
+			"name": "Karlsson, Joe"
+		}
+	],
+	"license": "MIT",
+	"keywords": [
+		"Spotify",
+		"React",
+		"web player"
+	],
+	"related_identifiers": [
+		{
+			"identifier": "https://www.joekarlsson.com/blog/how-to-build-a-spotify-player-with-react-in-15-minutes/",
+			"relation": "isSupplementTo",
+			"resource_type": "publication-blogpost"
+		}
+	]
+}
