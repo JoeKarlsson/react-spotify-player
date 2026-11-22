@@ -50,6 +50,11 @@ npm run preview      # serve the build
 Stuck? See [TROUBLESHOOTING.md](TROUBLESHOOTING.md). For more endpoints to try,
 see [API_ENDPOINTS_GUIDE.md](API_ENDPOINTS_GUIDE.md).
 
+## Credits
+
+The player's layout and styles (the `now-playing` and `progress` classes) come from
+José M. Pérez's [spotify-player](https://github.com/JMPerez/spotify-player) example (2017).
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
