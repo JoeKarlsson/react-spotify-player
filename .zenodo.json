@@ -18,7 +18,7 @@
 		{
 			"identifier": "https://www.joekarlsson.com/blog/how-to-build-a-spotify-player-with-react-in-15-minutes/",
 			"relation": "isSupplementTo",
-			"resource_type": "publication-blogpost"
+			"resource_type": "publication-other"
 		}
 	]
 }
